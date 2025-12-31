@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aadhaar Verified</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Aadhaar Verified</h2>
+
+    <div class="data">
+        <p><b>Name:</b> {{ data.name }}</p>
+        <p><b>DOB:</b> {{ data.dob }}</p>
+        <p><b>Gender:</b> {{ data.gender }}</p>
+        <p><b>Address:</b> {{ data.address }}</p>
+        <p><b>Aadhaar:</b> {{ data.aadhaar }}</p>
+    </div>
+</div>
+</body>
+</html>

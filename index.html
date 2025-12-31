@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phone Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Login with Phone</h2>
+    <form method="post">
+        <input type="text" name="phone" placeholder="Enter phone number" required>
+        <button type="submit">Send OTP</button>
+    </form>
+</div>
+</body>
+</html>
